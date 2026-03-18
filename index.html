@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buy Laptops, Desktops and IT Products in Chennai | Supreme Computers India</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--primary:#0057B8;--accent:#E63312;--dark:#1a1a1a;--light:#f5f5f5;--white:#fff;--border:#e0e0e0;--text:#333;--muted:#666}
+body{font-family:'Poppins',sans-serif;color:var(--text);background:var(--white)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{cursor:pointer;font-family:'Poppins',sans-serif}
+.ann{background:#111;color:#fff;padding:7px 0;font-size:11.5px;font-weight:500;overflow:hidden;white-space:nowrap}
+.ann-track{display:inline-block;animation:scroll 40s linear infinite}
+@keyframes scroll{0%{transform:translateX(100vw)}100%{transform:translateX(-100%)}}
+header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.09);position:sticky;top:0;z-index:900}
+.h-top{display:flex;align-items:center;gap:16px;padding:12px 32px}
+.logo-wrap{display:flex;flex-direction:column;line-height:1;flex-shrink:0}
+.logo-main{font-family:'Rajdhani',sans-serif;font-size:28px;font-weight:700;color:var(--primary);letter-spacing:.5px}
+.logo-sub{font-size:9.5px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+.h-search{flex:1;max-width:520px;display:flex;border:2px solid var(--primary);border-radius:4px;overflow:hidden}
+.h-search input{flex:1;padding:9px 14px;border:none;outline:none;font-size:13px;font-family:'Poppins',sans-serif}
+.h-search button{background:var(--primary);border:none;padding:9px 18px;color:#fff;font-size:17px;transition:background .2s}
+.h-search button:hover{background:#0046a0}
+.h-actions{margin-left:auto;display:flex;align-items:center;gap:14px;flex-shrink:0}
+.h-actions a,.h-actions button{font-size:12.5px;font-weight:500;color:var(--text);background:none;border:none;padding:0;transition:color .2s}
+.h-actions a:hover,.h-actions button:hover{color:var(--primary)}
+.cart-trigger{background:var(--primary)!important;color:#fff!important;padding:8px 16px!important;border-radius:4px!important;font-weight:700!important;display:flex!important;align-items:center;gap:7px;position:relative}
+.badge{background:var(--accent);color:#fff;border-radius:50%;width:18px;height:18px;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;position:absolute;top:-7px;right:-7px}
+nav{background:var(--primary);display:flex;align-items:center;padding:0 32px;position:relative;z-index:800}
+.nav-item{position:relative}
+.nav-link{display:flex;align-items:center;gap:4px;padding:13px 14px;color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.3px;white-space:nowrap;transition:background .2s;cursor:pointer;user-select:none;border:none;background:transparent}
+.nav-link svg{width:10px;height:10px;fill:#fff;flex-shrink:0;transition:transform .25s}
+.nav-item.open>.nav-link svg{transform:rotate(180deg)}
+.nav-link:hover,.nav-item.open>.nav-link{background:rgba(255,255,255,.18)}
+.nav-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
+.flash-btn{background:var(--accent);color:#fff;border:none;padding:8px 18px;border-radius:3px;font-size:12.5px;font-weight:700;letter-spacing:.5px;animation:glow 2s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(230,51,18,0)}50%{box-shadow:0 0 12px rgba(230,51,18,.6)}}
+.mega{display:none;position:absolute;top:100%;left:0;min-width:660px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.15);border-top:3px solid var(--primary);z-index:999;padding:22px 28px;flex-wrap:wrap;gap:0}
+.nav-item.open>.mega{display:flex}
+.mega-col{min-width:130px;padding-right:22px;margin-bottom:10px}
+.mega-col h5{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--primary);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.mega-col ul{list-style:none}
+.mega-col ul li{margin-bottom:6px}
+.mega-col ul li a{font-size:12.5px;color:var(--text);display:block;padding:2px 0;transition:color .15s,padding-left .15s}
+.mega-col ul li a:hover{color:var(--primary);padding-left:5px}
+.trending{background:#eef3ff;padding:7px 32px;display:flex;align-items:center;gap:14px;font-size:11.5px}
+.tr-label{font-weight:700;color:var(--primary)}
+.tr-tags{display:flex;gap:7px;flex-wrap:wrap}
+.tr-tags a{background:#fff;border:1px solid var(--primary);color:var(--primary);padding:2px 11px;border-radius:20px;font-size:11px;font-weight:600;transition:all .2s}
+.tr-tags a:hover{background:var(--primary);color:#fff}
+.hero{position:relative;height:490px;overflow:hidden;background:#000}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .7s}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide-over{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.58) 0%,transparent 58%)}
+.slide-txt{position:absolute;left:72px;top:50%;transform:translateY(-50%);color:#fff;max-width:460px}
+.slide-txt h1{font-family:'Rajdhani',sans-serif;font-size:46px;font-weight:700;line-height:1.1;margin-bottom:12px;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+.slide-txt p{font-size:15px;margin-bottom:22px;opacity:.9}
+.btn-hero{background:var(--accent);color:#fff;padding:11px 30px;border-radius:4px;font-weight:700;font-size:13.5px;display:inline-block;transition:transform .2s,opacity .2s;border:none;cursor:pointer}
+.btn-hero:hover{transform:translateY(-2px);opacity:.9}
+.s-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:10}
+.s-dots span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.45);cursor:pointer;transition:background .2s}
+.s-dots span.active{background:#fff}
+.s-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.22);color:#fff;border:none;width:46px;height:46px;border-radius:50%;font-size:26px;display:flex;align-items:center;justify-content:center;z-index:10;transition:background .2s}
+.s-nav:hover{background:rgba(255,255,255,.4)}
+.s-prev{left:18px}.s-next{right:18px}
+.benefits{background:var(--primary);padding:18px 32px;display:flex;justify-content:space-around;flex-wrap:wrap;gap:16px}
+.bitem{display:flex;align-items:center;gap:12px;color:#fff}
+.bicon{font-size:26px}
+.btxt h4{font-size:12.5px;font-weight:700}
+.btxt p{font-size:11px;opacity:.85}
+section{padding:52px 32px}
+.sec-hd{text-align:center;margin-bottom:36px}
+.sec-hd h2{font-family:'Rajdhani',sans-serif;font-size:32px;font-weight:700;color:var(--dark);margin-bottom:6px}
+.sec-hd p{color:var(--muted);font-size:13px}
+.view-all-btn{display:inline-block;margin-top:10px;background:var(--primary);color:#fff;padding:8px 22px;border-radius:4px;font-size:12.5px;font-weight:600;transition:background .2s;border:none;cursor:pointer}
+.view-all-btn:hover{background:#0046a0}
+.bg-light{background:var(--light)}
+.brands-sec{background:#f8f8f8;padding:36px 32px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.brands-grid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.brand-card{background:#fff;border:1px solid var(--border);border-radius:8px;width:108px;height:68px;display:flex;align-items:center;justify-content:center;padding:10px;cursor:pointer;transition:box-shadow .2s,transform .2s}
+.brand-card:hover{box-shadow:0 4px 18px rgba(0,0,0,.1);transform:translateY(-2px)}
+.brand-card img{max-width:100%;max-height:38px;object-fit:contain;filter:grayscale(20%);transition:filter .2s}
+.brand-card:hover img{filter:grayscale(0%)}
+.coll-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.coll-card{border:1px solid var(--border);border-radius:10px;overflow:hidden;text-align:center;padding:28px 18px;background:#fff;cursor:pointer;transition:box-shadow .3s,transform .3s}
+.coll-card:hover{box-shadow:0 8px 28px rgba(0,0,0,.1);transform:translateY(-4px)}
+.coll-card img{width:72px;height:72px;object-fit:contain;margin:0 auto 14px}
+.coll-card h3{font-size:13.5px;font-weight:700;color:var(--dark)}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prod-grid.cols3{grid-template-columns:repeat(3,1fr)}
+.prod-card{background:#fff;border:1px solid var(--border);border-radius:10px;overflow:hidden;position:relative;transition:box-shadow .3s,transform .3s;display:flex;flex-direction:column}
+.prod-card:hover{box-shadow:0 10px 32px rgba(0,0,0,.12);transform:translateY(-4px)}
+.prod-badge{position:absolute;top:10px;left:10px;background:var(--accent);color:#fff;font-size:9.5px;font-weight:700;padding:3px 8px;border-radius:3px;z-index:2;letter-spacing:.5px}
+.prod-img{height:195px;display:flex;align-items:center;justify-content:center;padding:18px;background:#f9f9f9;overflow:hidden;cursor:pointer}
+.prod-img img{max-height:155px;object-fit:contain;transition:transform .4s}
+.prod-card:hover .prod-img img{transform:scale(1.06)}
+.prod-info{padding:14px;flex:1;display:flex;flex-direction:column}
+.prod-brand{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--primary);margin-bottom:4px}
+.prod-name{font-size:12.5px;font-weight:600;color:var(--dark);margin-bottom:10px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer;min-height:35px}
+.prod-price{font-size:15.5px;font-weight:700;color:var(--primary);margin-top:auto}
+.atc-btn{width:100%;background:var(--primary);color:#fff;border:none;padding:10px;font-size:12.5px;font-weight:600;letter-spacing:.3px;transition:background .2s;margin-top:auto}
+.atc-btn:hover{background:#0046a0}
+/* ALL PRODUCTS PAGE */
+#all-products-page{display:none;position:fixed;inset:0;background:#fff;z-index:1100;overflow-y:auto}
+#all-products-page.open{display:block}
+.ap-header{background:var(--primary);color:#fff;padding:14px 32px;display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:10;flex-wrap:wrap}
+.ap-header h2{font-family:'Rajdhani',sans-serif;font-size:24px;font-weight:700;margin:0;flex-shrink:0}
+#ap-search{padding:8px 14px;border:none;border-radius:4px;font-size:13px;font-family:'Poppins',sans-serif;width:240px;outline:none}
+.ap-close{margin-left:auto;background:rgba(255,255,255,.2);border:none;color:#fff;padding:8px 18px;border-radius:4px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:5px;flex-shrink:0}
+.ap-close:hover{background:rgba(255,255,255,.35)}
+.ap-filter-bar{background:#f0f4ff;padding:12px 32px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--border);position:sticky;top:57px;z-index:9}
+.ap-filter-bar label{font-size:12px;font-weight:700;color:var(--primary);flex-shrink:0}
+.filter-btn{background:#fff;border:1px solid var(--border);padding:5px 13px;border-radius:20px;font-size:11.5px;font-weight:500;transition:all .2s;white-space:nowrap}
+.filter-btn:hover,.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.ap-body{padding:28px 32px}
+.ap-section{margin-bottom:44px}
+.ap-section-title{font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--dark);margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid var(--primary);display:flex;align-items:center;gap:10px}
+/* CART */
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:1200;opacity:0;pointer-events:none;transition:opacity .3s}
+.cart-overlay.open{opacity:1;pointer-events:all}
+.cart-panel{position:fixed;top:0;right:-420px;width:400px;height:100vh;background:#fff;z-index:1201;transition:right .3s ease;display:flex;flex-direction:column}
+.cart-overlay.open .cart-panel{right:0}
+.c-head{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--border);background:var(--primary);color:#fff}
+.c-head h3{font-size:17px;font-weight:700}
+.c-head-close{background:none;border:none;color:#fff;font-size:24px;line-height:1;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:background .2s}
+.c-head-close:hover{background:rgba(255,255,255,.2)}
+.c-items{flex:1;overflow-y:auto;padding:14px 20px}
+.c-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;color:var(--muted);text-align:center}
+.c-empty-icon{font-size:52px}
+.c-empty p{font-size:15px}
+.c-empty button{background:var(--primary);color:#fff;padding:10px 24px;border-radius:4px;font-weight:600;font-size:13px;border:none}
+.c-item{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--border);position:relative}
+.c-item-img{width:66px;height:66px;object-fit:contain;background:#f5f5f5;border-radius:6px;flex-shrink:0}
+.c-item-info{flex:1;padding-right:28px}
+.c-item-name{font-size:12px;font-weight:600;color:var(--dark);line-height:1.4;margin-bottom:4px}
+.c-item-brand{font-size:9.5px;color:var(--primary);font-weight:700;text-transform:uppercase;margin-bottom:3px}
+.c-item-price{font-size:14px;font-weight:700;color:var(--primary)}
+.c-item-qty{display:flex;align-items:center;gap:8px;margin-top:7px}
+.qty-btn{background:var(--light);border:1px solid var(--border);width:26px;height:26px;border-radius:4px;font-size:16px;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.qty-btn:hover{background:var(--primary);color:#fff;border-color:var(--primary)}
+.qty-val{font-size:13px;font-weight:700;min-width:22px;text-align:center}
+.c-item-del{position:absolute;top:13px;right:0;background:none;border:none;color:#ccc;font-size:16px;transition:color .2s;width:24px;height:24px;display:flex;align-items:center;justify-content:center}
+.c-item-del:hover{color:var(--accent)}
+.c-foot{padding:16px 20px;border-top:1px solid var(--border);background:#fafafa}
+.c-subtotal{display:flex;justify-content:space-between;font-size:15px;font-weight:700;margin-bottom:14px}
+.c-subtotal span:last-child{color:var(--primary)}
+.c-checkout{width:100%;background:var(--accent);color:#fff;border:none;padding:13px;font-size:14px;font-weight:700;border-radius:4px;letter-spacing:.5px;transition:background .2s}
+.c-checkout:hover{background:#c02a0a}
+.c-continue{width:100%;background:#fff;color:var(--primary);border:2px solid var(--primary);padding:11px;font-size:13px;font-weight:600;border-radius:4px;margin-top:8px;transition:all .2s}
+.c-continue:hover{background:var(--primary);color:#fff}
+/* PRODUCT MODAL */
+.pdm-overlay{position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:1300;display:none;align-items:center;justify-content:center;padding:20px}
+.pdm-overlay.open{display:flex}
+.pdm{background:#fff;border-radius:12px;max-width:860px;width:100%;max-height:90vh;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;position:relative}
+.pdm-imgs{background:#f5f5f5;display:flex;align-items:center;justify-content:center;padding:32px;border-radius:12px 0 0 12px;min-height:280px}
+.pdm-imgs img{max-height:260px;object-fit:contain;width:100%}
+.pdm-info{padding:32px}
+.pdm-close{position:absolute;top:12px;right:12px;background:var(--light);border:none;width:32px;height:32px;border-radius:50%;font-size:18px;display:flex;align-items:center;justify-content:center;color:var(--text);z-index:2}
+.pdm-close:hover{background:var(--border)}
+.pdm-brand{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--primary);margin-bottom:6px}
+.pdm-name{font-size:17px;font-weight:700;color:var(--dark);margin-bottom:14px;line-height:1.35}
+.pdm-price{font-size:26px;font-weight:700;color:var(--primary);margin-bottom:18px}
+.pdm-specs{font-size:12.5px;color:var(--muted);line-height:2;margin-bottom:22px;background:#f9f9f9;padding:12px 16px;border-radius:6px}
+.pdm-atc{width:100%;background:var(--primary);color:#fff;border:none;padding:13px;font-size:14px;font-weight:700;border-radius:4px;transition:background .2s;margin-bottom:8px}
+.pdm-atc:hover{background:#0046a0}
+.pdm-wish{width:100%;background:#fff;color:var(--primary);border:2px solid var(--primary);padding:11px;font-size:13px;font-weight:600;border-radius:4px;transition:all .2s}
+.pdm-wish:hover{background:var(--primary);color:#fff}
+/* TOAST */
+.toast{position:fixed;bottom:28px;right:28px;background:#1a1a1a;color:#fff;padding:13px 20px;border-radius:8px;font-size:13px;z-index:9999;transform:translateY(70px);opacity:0;transition:all .3s;display:flex;align-items:center;gap:8px;max-width:340px;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.toast.show{transform:translateY(0);opacity:1}
+/* VIDEO */
+.vid-sec{background:var(--dark);padding:52px 32px;text-align:center}
+.vid-sec h2{font-family:'Rajdhani',sans-serif;font-size:32px;color:#fff;margin-bottom:28px}
+.vid-box{background:#111;border:2px solid #2a2a2a;border-radius:12px;max-width:680px;margin:0 auto;height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;cursor:pointer;transition:border-color .3s}
+.vid-box:hover{border-color:var(--primary)}
+.play-btn{width:68px;height:68px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff}
+.vid-box p{color:#aaa;font-size:13.5px}
+/* FOOTER */
+footer{background:#111;color:#aaa}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;padding:48px 32px;border-bottom:1px solid #222}
+.ft-logo{font-family:'Rajdhani',sans-serif;font-size:26px;color:#fff;font-weight:700;margin-bottom:12px}
+.ft-about{font-size:12.5px;line-height:1.8;margin-bottom:18px}
+.ft-social{display:flex;gap:10px}
+.ft-social a{width:34px;height:34px;border:1px solid #2a2a2a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;transition:all .2s}
+.ft-social a:hover{border-color:var(--primary);color:var(--primary)}
+footer h4{color:#fff;font-size:13px;font-weight:700;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+footer ul{list-style:none}
+footer ul li{margin-bottom:9px}
+footer ul li a,footer ul li button{font-size:12.5px;color:#aaa;transition:color .2s;background:none;border:none;padding:0;cursor:pointer;text-align:left}
+footer ul li a:hover,footer ul li button:hover{color:var(--primary)}
+.ft-bottom{padding:14px 32px;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.ft-bottom a{color:var(--primary)}
+@media(max-width:1100px){.prod-grid{grid-template-columns:repeat(3,1fr)}.coll-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:900px){.prod-grid,.coll-grid{grid-template-columns:repeat(2,1fr)}.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+  .h-top{padding:10px 16px}.h-search{display:none}
+  nav{padding:0 12px;overflow-x:auto}.nav-link{padding:12px 10px;font-size:11.5px}
+  section{padding:36px 16px}.ap-body{padding:16px 16px}
+  .prod-grid,.coll-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .hero{height:280px}.slide-txt{left:20px}.slide-txt h1{font-size:26px}
+  .benefits{flex-direction:column}.ft{grid-template-columns:1fr;padding:28px 16px}
+  .ft-bottom{flex-direction:column;gap:6px;text-align:center}
+  .pdm{grid-template-columns:1fr}.pdm-imgs{border-radius:12px 12px 0 0}
+  .cart-panel{width:100%;right:-100%}
+}
+</style>
+</head>
+<body>
+
+<div class="ann"><span class="ann-track">🚀 Free Shipping on orders above Rs. 20,000 &nbsp;|&nbsp; ✅ Authorized HP, ASUS, Lenovo Dealer in Chennai &nbsp;|&nbsp; 📞 Call: +91 98400 00000 &nbsp;|&nbsp; 🎁 Exclusive Gaming Laptop Deals &nbsp;|&nbsp; 💼 Business IT Solutions Available &nbsp;|&nbsp; 🚀 Free Shipping on orders above Rs. 20,000 &nbsp;|&nbsp; ✅ Authorized HP, ASUS, Lenovo Dealer in Chennai &nbsp;|&nbsp; 📞 Call: +91 98400 00000 &nbsp;|&nbsp; 🎁 Exclusive Gaming Laptop Deals &nbsp;|&nbsp; 💼 Business IT Solutions Available</span></div>
+
+<header>
+  <div class="h-top">
+    <div class="logo-wrap"><span class="logo-main">Supreme</span><span class="logo-sub">Computers India Pvt Ltd</span></div>
+    <div class="h-search"><input type="text" id="searchInput" placeholder="Search laptops, printers, monitors, POS…"><button onclick="doSearch()">🔍</button></div>
+    <div class="h-actions">
+      <a href="#">Sign In</a>
+      <a href="#">Create Account</a>
+      <button class="cart-trigger" onclick="openCart()">🛒 Cart<span class="badge" id="cartBadge">0</span></button>
+    </div>
+  </div>
+  <nav>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">Laptops & Desktops<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>Consumer Notebooks</h5><ul><li><a href="#" onclick="FP('HP Consumer Laptops','hp-consumer')">HP</a></li><li><a href="#" onclick="FP('ASUS Consumer Laptops','asus-consumer')">Asus</a></li><li><a href="#" onclick="FP('Lenovo Laptops','lenovo')">Lenovo</a></li></ul></div>
+        <div class="mega-col"><h5>Business Notebooks</h5><ul><li><a href="#" onclick="FP('HP Business Laptops','hp-business')">HP</a></li><li><a href="#" onclick="FP('ASUS Business Laptops','asus-business')">Asus</a></li></ul></div>
+        <div class="mega-col"><h5>Consumer Desktops</h5><ul><li><a href="#" onclick="FP('ASUS Desktops','asus-desktop')">Asus</a></li><li><a href="#" onclick="FP('Lenovo Desktops','lenovo-desktop')">Lenovo</a></li></ul></div>
+        <div class="mega-col"><h5>Business Desktops</h5><ul><li><a href="#" onclick="FP('HP Business Desktops','hp-desktop')">HP</a></li><li><a href="#" onclick="FP('ASUS Biz Desktops','asus-desktop')">Asus</a></li></ul></div>
+        <div class="mega-col"><h5>Refurbished</h5><ul><li><a href="#" onclick="FP('Refurbished Desktops','refurbished')">Refurb Desktops</a></li><li><a href="#" onclick="FP('Refurbished Laptops','refurbished')">Refurb Laptops</a></li></ul></div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">Printers<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>Printers & Scanners</h5><ul><li><a href="#" onclick="FP('HP Printers','hp-printer')">HP Printers</a></li></ul></div>
+        <div class="mega-col"><h5>Cartridges</h5><ul><li><a href="#" onclick="FP('HP Ink & Toners','cartridge')">HP Ink & Toners</a></li></ul></div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">Peripherals<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>PC Monitors</h5><ul><li><a href="#" onclick="FP('HP Monitors','monitor')">HP Monitors</a></li><li><a href="#" onclick="FP('BenQ Monitors','monitor')">BenQ</a></li><li><a href="#" onclick="FP('Samsung Monitors','monitor')">Samsung</a></li><li><a href="#" onclick="FP('LG Monitors','monitor')">LG</a></li></ul></div>
+        <div class="mega-col"><h5>Components</h5><ul><li><a href="#" onclick="FP('PC Accessories','accessory')">PC Accessories</a></li><li><a href="#" onclick="FP('Storage Drives','storage')">Storage</a></li><li><a href="#" onclick="FP('UPS Systems','ups')">UPS</a></li></ul></div>
+        <div class="mega-col"><h5>Security</h5><ul><li><a href="#" onclick="FP('Bosch Security','security')">Bosch</a></li></ul></div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">Business Solutions<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>POS Solutions</h5><ul><li><a href="#" onclick="FP('Posiflex POS','pos')">Posiflex</a></li><li><a href="#" onclick="FP('Zebra Devices','pos')">Zebra</a></li><li><a href="#" onclick="FP('Honeywell','pos')">Honeywell</a></li><li><a href="#" onclick="FP('Rugtek POS','pos')">Rugtek</a></li></ul></div>
+        <div class="mega-col"><h5>HPE Server</h5><ul><li><a href="#" onclick="FP('Tower Servers','server')">Tower Server</a></li><li><a href="#" onclick="FP('Rack Servers','server')">Rack Server</a></li></ul></div>
+        <div class="mega-col"><h5>Networking</h5><ul><li><a href="#" onclick="FP('Cisco Networking','networking')">Cisco</a></li><li><a href="#" onclick="FP('Aruba Networking','networking')">Aruba</a></li><li><a href="#" onclick="FP('D-Link','networking')">D-Link</a></li></ul></div>
+        <div class="mega-col"><h5>NAS Storage</h5><ul><li><a href="#" onclick="FP('Synology NAS','synology')">Synology NAS</a></li><li><a href="#" onclick="FP('Synology SSD','synology')">Synology SSD</a></li></ul></div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">AV Solutions<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>Large Format Displays</h5><ul><li><a href="#" onclick="FP('Sony LFD','lfd')">Sony LFD</a></li><li><a href="#" onclick="FP('LG LFD','lfd')">LG LFD</a></li><li><a href="#" onclick="FP('Samsung LFD','lfd')">Samsung LFD</a></li></ul></div>
+        <div class="mega-col"><h5>Projectors</h5><ul><li><a href="#" onclick="FP('Sony Projectors','projector')">Sony</a></li><li><a href="#" onclick="FP('BenQ Projectors','projector')">BenQ</a></li></ul></div>
+        <div class="mega-col"><h5>Video & Voice</h5><ul><li><a href="#" onclick="FP('Poly Solutions','voip')">Poly</a></li></ul></div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">Gadgets<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>Audio</h5><ul><li><a href="#" onclick="FP('JBL Audio','gadget')">JBL</a></li></ul></div>
+        <div class="mega-col"><h5>Smartphones</h5><ul><li><a href="#" onclick="FP('Samsung Phones','gadget')">Samsung</a></li></ul></div>
+        <div class="mega-col"><h5>Walkie Talkie</h5><ul><li><a href="#" onclick="FP('Himalayan Walkie Talkie','walkie')">Himalayan</a></li></ul></div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <button class="nav-link" onclick="toggleNav(this)">Clearance Sale<svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg></button>
+      <div class="mega">
+        <div class="mega-col"><h5>Laptop & Desktop Zone</h5><ul><li><a href="#" onclick="FP('HP Clearance','clearance')">HP</a></li><li><a href="#" onclick="FP('Lenovo Clearance','clearance')">Lenovo</a></li><li><a href="#" onclick="FP('ASUS Clearance','clearance')">Asus</a></li></ul></div>
+        <div class="mega-col"><h5>AV Clearance</h5><ul><li><a href="#" onclick="FP('Sony Clearance','clearance')">Sony</a></li><li><a href="#" onclick="FP('Samsung Clearance','clearance')">Samsung</a></li><li><a href="#" onclick="FP('BenQ Clearance','clearance')">BenQ</a></li></ul></div>
+        <div class="mega-col"><h5>Business Clearance</h5><ul><li><a href="#" onclick="FP('Bosch Clearance','clearance')">Bosch</a></li><li><a href="#" onclick="FP('D-Link Clearance','clearance')">D-Link</a></li><li><a href="#" onclick="FP('UPS Clearance','ups')">UPS</a></li></ul></div>
+      </div>
+    </div>
+    <button class="nav-link" onclick="FP('Gaming Laptops','asus-consumer')">Gamers Zone</button>
+    <button class="nav-link">Blogs</button>
+    <div class="nav-actions"><button class="flash-btn" onclick="FP('⚡ Flash Sale — All Deals','clearance')">⚡ Flash Sale</button></div>
+  </nav>
+  <div class="trending">
+    <span class="tr-label">Trending Now:</span>
+    <div class="tr-tags">
+      <a href="#" onclick="FP('HP Products','hp-consumer');return false">HP</a>
+      <a href="#" onclick="FP('ASUS Products','asus-consumer');return false">ASUS</a>
+      <a href="#" onclick="FP('Lenovo Products','lenovo');return false">LENOVO</a>
+      <a href="#" onclick="FP('Sony Products','lfd');return false">SONY</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="slide active"><div class="slide-over"></div><img src="https://supremeindia.com/cdn/shop/files/Website_banner_-_all_in_one.png?v=1771228604&width=1600" alt="All in One"><div class="slide-txt"><h1>All-In-One PCs<br>Save 20% Today</h1><p>HP, ASUS & Lenovo — Summer Sale is ON!</p><button class="btn-hero" onclick="FP('All-In-One PCs','hp-desktop')">Shop Now</button></div></div>
+  <div class="slide"><div class="slide-over"></div><img src="https://supremeindia.com/cdn/shop/files/lenovo_27be7619-cbce-47ab-a875-1bae330a0b6d.png?v=1770900276&width=1600" alt="Lenovo"><div class="slide-txt"><h1>Authorized<br>Lenovo Dealer</h1><p>AI-Powered Laptops & Copilot+ PCs in Chennai</p><button class="btn-hero" onclick="FP('Lenovo Products','lenovo')">Explore Lenovo</button></div></div>
+  <div class="slide"><div class="slide-over"></div><img src="https://supremeindia.com/cdn/shop/files/Gaming_Laptops-2.png?v=1765797196&width=1600" alt="Gaming"><div class="slide-txt"><h1>Best Gaming<br>Laptops in Chennai</h1><p>Unleash Ultimate Performance — Visit Our Gamers Zone</p><button class="btn-hero" onclick="FP('Gaming Laptops','asus-consumer')">Gamers Zone</button></div></div>
+  <div class="slide"><div class="slide-over"></div><img src="https://supremeindia.com/cdn/shop/files/asus_laptop.png?v=1769515542&width=1600" alt="ASUS"><div class="slide-txt"><h1>ASUS Copilot+<br>PCs Are Here</h1><p>AI-Powered Windows Laptops — Available Now</p><button class="btn-hero" onclick="FP('ASUS Laptops','asus-consumer')">Shop ASUS</button></div></div>
+  <div class="slide"><div class="slide-over"></div><img src="https://supremeindia.com/cdn/shop/files/hp_-_printer_-1.png?v=1771337235&width=1600" alt="HP Printers"><div class="slide-txt"><h1>HP Printer<br>Distributor</h1><p>Authorized Dealer in Chennai & Tamil Nadu</p><button class="btn-hero" onclick="FP('HP Printers','hp-printer')">Shop Printers</button></div></div>
+  <button class="s-nav s-prev" onclick="changeSlide(-1)">&#8249;</button>
+  <button class="s-nav s-next" onclick="changeSlide(1)">&#8250;</button>
+  <div class="s-dots" id="slideDots"></div>
+</div>
+
+<div class="benefits">
+  <div class="bitem"><div class="bicon">🚚</div><div class="btxt"><h4>Fast. Reliable. Trackable.</h4><p>Free shipping above ₹20,000</p></div></div>
+  <div class="bitem"><div class="bicon">🔄</div><div class="btxt"><h4>No Hassle Replacements.</h4><p>Easy returns & exchanges</p></div></div>
+  <div class="bitem"><div class="bicon">🌿</div><div class="btxt"><h4>Green Safe Packaging.</h4><p>Eco-friendly delivery</p></div></div>
+  <div class="bitem"><div class="bicon">🏆</div><div class="btxt"><h4>100% Authorized Dealer.</h4><p>Genuine products guaranteed</p></div></div>
+</div>
+
+<div class="brands-sec">
+  <div style="text-align:center;margin-bottom:22px"><h2 style="font-family:'Rajdhani',sans-serif;font-size:30px;font-weight:700;color:var(--dark)">Our Brands</h2><p style="color:var(--muted);font-size:13px">Authorized dealer for world's leading technology brands</p></div>
+  <div class="brands-grid">
+    <div class="brand-card" onclick="FP('HP Products','hp-consumer')"><img src="https://supremeindia.com/cdn/shop/collections/Hewlett-Packard-Logo.wine.svg?v=1752495663" alt="HP"></div>
+    <div class="brand-card" onclick="FP('ASUS Products','asus-consumer')"><img src="https://supremeindia.com/cdn/shop/collections/Asus-Logo.wine.svg?v=1752495755" alt="ASUS"></div>
+    <div class="brand-card" onclick="FP('Lenovo Products','lenovo')"><img src="https://supremeindia.com/cdn/shop/collections/Lenovo.svg?v=1752644906" alt="Lenovo"></div>
+    <div class="brand-card" onclick="FP('Samsung Products','lfd')"><img src="https://supremeindia.com/cdn/shop/files/Samsung_48f62631-b484-4990-8168-aadbfef66c17.svg?v=1752588594" alt="Samsung"></div>
+    <div class="brand-card" onclick="FP('Sony Products','lfd')"><img src="https://supremeindia.com/cdn/shop/files/Sony-Logo.wine.svg?v=1751276449" alt="Sony"></div>
+    <div class="brand-card" onclick="FP('BenQ Products','projector')"><img src="https://supremeindia.com/cdn/shop/collections/BenQ-Logo.wine.svg?v=1752495809" alt="BenQ"></div>
+    <div class="brand-card"><img src="https://supremeindia.com/cdn/shop/files/Dell.svg?v=1752589090" alt="Dell"></div>
+    <div class="brand-card" onclick="FP('Cisco Networking','networking')"><img src="https://supremeindia.com/cdn/shop/files/Cisco.svg?v=1752589023" alt="Cisco"></div>
+    <div class="brand-card" onclick="FP('HPE Servers','server')"><img src="https://supremeindia.com/cdn/shop/files/Hewlett_Packard_Enterprise_b08aaa8b-e228-477a-88ce-3c4fa7b28283.svg?v=1752580059" alt="HPE"></div>
+    <div class="brand-card" onclick="FP('D-Link','networking')"><img src="https://supremeindia.com/cdn/shop/files/D-Link-Logo.wine.svg?v=1751276449" alt="D-Link"></div>
+    <div class="brand-card"><img src="https://supremeindia.com/cdn/shop/files/Logitech-Logo.svg?v=1752585612" alt="Logitech"></div>
+    <div class="brand-card" onclick="FP('Microsoft','accessory')"><img src="https://supremeindia.com/cdn/shop/files/Microsoft.svg?v=1752588368" alt="Microsoft"></div>
+    <div class="brand-card" onclick="FP('Apple','accessory')"><img src="https://supremeindia.com/cdn/shop/files/Apple.svg?v=1752589119" alt="Apple"></div>
+    <div class="brand-card" onclick="FP('LG Products','lfd')"><img src="https://supremeindia.com/cdn/shop/files/LG.svg?v=1752588525" alt="LG"></div>
+    <div class="brand-card" onclick="FP('Synology NAS','synology')"><img src="https://supremeindia.com/cdn/shop/files/Synology.svg?v=1752587656" alt="Synology"></div>
+    <div class="brand-card" onclick="FP('JBL Audio','gadget')"><img src="https://supremeindia.com/cdn/shop/files/JBL_0a8bd185-f77f-4dfa-af7e-06c86086dc3a.svg?v=1752589267" alt="JBL"></div>
+    <div class="brand-card" onclick="FP('Bosch Security','security')"><img src="https://supremeindia.com/cdn/shop/files/Bosch.svg?v=1752588395" alt="Bosch"></div>
+    <div class="brand-card"><img src="https://supremeindia.com/cdn/shop/files/Nvidia.svg?v=1752587102" alt="Nvidia"></div>
+    <div class="brand-card" onclick="FP('Storage Products','storage')"><img src="https://supremeindia.com/cdn/shop/files/Western-Digital-Logo-2025.svg?v=1754388168" alt="WD"></div>
+    <div class="brand-card" onclick="FP('Storage Products','storage')"><img src="https://supremeindia.com/cdn/shop/files/SanDisk.svg?v=1752588218" alt="SanDisk"></div>
+  </div>
+</div>
+
+<section class="bg-light">
+  <div class="sec-hd"><h2>Featured Collections</h2><p>Top Tech Picks – Curated for Performance & Speed</p><button class="view-all-btn" onclick="openAllProducts()">View All Products</button></div>
+  <div class="coll-grid">
+    <div class="coll-card" onclick="FP('Laptops','hp-consumer')"><img src="https://supremeindia.com/cdn/shop/collections/Laptops.png?v=1752060647" alt="Laptops"><h3>Laptops</h3></div>
+    <div class="coll-card" onclick="FP('Monitors','monitor')"><img src="https://supremeindia.com/cdn/shop/collections/Monitors.png?v=1752059395" alt="Monitors"><h3>Monitors</h3></div>
+    <div class="coll-card" onclick="FP('Desktops','hp-desktop')"><img src="https://supremeindia.com/cdn/shop/collections/Desktops.png?v=1752063811" alt="Desktops"><h3>Desktops</h3></div>
+    <div class="coll-card" onclick="FP('Projectors','projector')"><img src="https://supremeindia.com/cdn/shop/collections/Projector1_1.png?v=1752063311" alt="Projectors"><h3>Projectors</h3></div>
+    <div class="coll-card" onclick="FP('Printers','hp-printer')"><img src="https://supremeindia.com/cdn/shop/collections/Printers_1.png?v=1752061138" alt="Printers"><h3>Printers</h3></div>
+    <div class="coll-card" onclick="FP('POS Solutions','pos')"><img src="https://supremeindia.com/cdn/shop/collections/POS_Solutions.png?v=1752060753" alt="POS"><h3>POS Solutions</h3></div>
+    <div class="coll-card" onclick="FP('Large Format Displays','lfd')"><img src="https://supremeindia.com/cdn/shop/collections/Large_Format_Displays.png?v=1753340917" alt="LFD"><h3>LFD</h3></div>
+    <div class="coll-card" onclick="FP('Cartridges & Toners','cartridge')"><img src="https://supremeindia.com/cdn/shop/collections/Ink_Toners.png?v=1752064362" alt="Toners"><h3>Cartridges & Toners</h3></div>
+  </div>
+</section>
+
+<section id="sec-hp"><div class="sec-hd"><h2>Top HP Laptops & Desktops</h2><p>Best Selling Models Now Available</p><button class="view-all-btn" onclick="FP('HP Products','hp-business')">View All HP →</button></div><div class="prod-grid" id="hp-grid"></div></section>
+<section class="bg-light"><div class="sec-hd"><h2>Your Perfect HP Printer — Designed to Impress</h2><p>Reliable. Efficient. Built for Every Need.</p><button class="view-all-btn" onclick="FP('HP Printers','hp-printer')">View All Printers →</button></div><div class="prod-grid" id="printer-grid"></div></section>
+<section><div class="sec-hd"><h2>Unleash Potential with ASUS Excellence</h2><p>Seamless multitasking with next-gen ASUS reliability</p><button class="view-all-btn" onclick="FP('ASUS Products','asus-consumer')">View All ASUS →</button></div><div class="prod-grid" id="asus-grid"></div></section>
+<section class="bg-light"><div class="sec-hd"><h2>Rugged Himalayan Walkie Talkie</h2><p>Stay Connected Anywhere — Seamless, Secure Communication</p><button class="view-all-btn" onclick="FP('Himalayan Walkie Talkie','walkie')">View All →</button></div><div class="prod-grid cols3" id="walkie-grid"></div></section>
+<section><div class="sec-hd"><h2>Synology Data Powerhouse</h2><p>High performance NAS storage engineered for reliability</p><button class="view-all-btn" onclick="FP('Synology NAS','synology')">View All →</button></div><div class="prod-grid" id="synology-grid"></div></section>
+
+<div class="vid-sec"><h2>Products Videos</h2><div class="vid-box"><div class="play-btn">▶</div><p>Watch Our Product Demos — Supreme Computers India</p></div></div>
+
+<footer>
+  <div class="ft">
+    <div>
+      <div class="ft-logo">Supreme</div>
+      <p class="ft-about">Supreme Computers India Pvt Ltd — Authorized dealer for HP, ASUS, Lenovo, Samsung, Sony, BenQ and more. Serving Chennai & Tamil Nadu with reliable IT products since decades.</p>
+      <div class="ft-social"><a href="#">𝕏</a><a href="#">f</a><a href="#">📷</a><a href="#">▶</a></div>
+    </div>
+    <div><h4>Quick Links</h4><ul><li><button onclick="FP('Laptops','hp-consumer')">Laptops</button></li><li><button onclick="FP('Desktops','hp-desktop')">Desktops</button></li><li><button onclick="FP('HP Printers','hp-printer')">Printers</button></li><li><button onclick="FP('Monitors','monitor')">Monitors</button></li><li><button onclick="openAllProducts()">All Products</button></li><li><a href="#">Blogs</a></li></ul></div>
+    <div><h4>Brands</h4><ul><li><button onclick="FP('HP','hp-consumer')">HP</button></li><li><button onclick="FP('ASUS','asus-consumer')">ASUS</button></li><li><button onclick="FP('Lenovo','lenovo')">Lenovo</button></li><li><button onclick="FP('Samsung','lfd')">Samsung</button></li><li><button onclick="FP('Sony','lfd')">Sony</button></li><li><button onclick="FP('Synology','synology')">Synology</button></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="#">Chennai, Tamil Nadu</a></li><li><a href="#">info@supremeindia.com</a></li><li><a href="#">+91 98400 00000</a></li></ul><br><h4>Policies</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Shipping Policy</a></li><li><a href="#">Refund Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+  </div>
+  <div class="ft-bottom"><span>© 2025 Supreme Computers India Pvt Ltd. All Rights Reserved.</span><span>Powered by <a href="#">Shopify</a></span></div>
+</footer>
+
+<!-- ALL PRODUCTS PAGE -->
+<div id="all-products-page">
+  <div class="ap-header">
+    <h2 id="ap-title">All Products</h2>
+    <input type="text" id="ap-search" placeholder="Search products…" oninput="renderAP()">
+    <button class="ap-close" onclick="closeAllProducts()">✕ Close</button>
+  </div>
+  <div class="ap-filter-bar">
+    <label>Filter:</label>
+    <button class="filter-btn active" onclick="setFilter('all',this)">All</button>
+    <button class="filter-btn" onclick="setFilter('hp-consumer',this)">HP Laptops</button>
+    <button class="filter-btn" onclick="setFilter('hp-business',this)">HP Business</button>
+    <button class="filter-btn" onclick="setFilter('hp-printer',this)">HP Printers</button>
+    <button class="filter-btn" onclick="setFilter('cartridge',this)">Cartridges</button>
+    <button class="filter-btn" onclick="setFilter('hp-desktop',this)">HP Desktops</button>
+    <button class="filter-btn" onclick="setFilter('asus-consumer',this)">ASUS</button>
+    <button class="filter-btn" onclick="setFilter('asus-business',this)">ASUS Biz</button>
+    <button class="filter-btn" onclick="setFilter('lenovo',this)">Lenovo</button>
+    <button class="filter-btn" onclick="setFilter('monitor',this)">Monitors</button>
+    <button class="filter-btn" onclick="setFilter('synology',this)">Synology</button>
+    <button class="filter-btn" onclick="setFilter('walkie',this)">Walkie Talkie</button>
+    <button class="filter-btn" onclick="setFilter('projector',this)">Projectors</button>
+    <button class="filter-btn" onclick="setFilter('pos',this)">POS</button>
+    <button class="filter-btn" onclick="setFilter('lfd',this)">LFD</button>
+    <button class="filter-btn" onclick="setFilter('networking',this)">Networking</button>
+    <button class="filter-btn" onclick="setFilter('server',this)">Servers</button>
+    <button class="filter-btn" onclick="setFilter('storage',this)">Storage</button>
+    <button class="filter-btn" onclick="setFilter('ups',this)">UPS</button>
+    <button class="filter-btn" onclick="setFilter('gadget',this)">Gadgets</button>
+    <button class="filter-btn" onclick="setFilter('clearance',this)">Clearance</button>
+    <button class="filter-btn" onclick="setFilter('refurbished',this)">Refurbished</button>
+  </div>
+  <div class="ap-body" id="ap-body"></div>
+</div>
+
+<!-- CART -->
+<div class="cart-overlay" id="cartOverlay">
+  <div class="cart-panel">
+    <div class="c-head"><h3>🛒 Shopping Cart</h3><button class="c-head-close" onclick="closeCart()">✕</button></div>
+    <div class="c-items" id="cartItems"></div>
+    <div class="c-foot" id="cartFoot" style="display:none">
+      <div class="c-subtotal"><span>Subtotal</span><span id="cartTotal">Rs. 0.00</span></div>
+      <button class="c-checkout" onclick="showToast('🎉 Redirecting to checkout…')">Proceed to Checkout →</button>
+      <button class="c-continue" onclick="closeCart()">Continue Shopping</button>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="pdm-overlay" id="pdmOverlay">
+  <div class="pdm" id="pdmBox">
+    <button class="pdm-close" onclick="closePDM()">✕</button>
+    <div class="pdm-imgs"><img id="pdm-img" src="" alt=""></div>
+    <div class="pdm-info">
+      <div class="pdm-brand" id="pdm-brand"></div>
+      <div class="pdm-name" id="pdm-name"></div>
+      <div class="pdm-price" id="pdm-price"></div>
+      <div class="pdm-specs" id="pdm-specs"></div>
+      <button class="pdm-atc" id="pdm-atc-btn">🛒 Add to Cart</button>
+      <button class="pdm-wish">♡ Add to Wishlist</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"><span id="toastMsg"></span></div>
+
+<script>
+// ── PRODUCTS DATA ──
+const P=[
+  {id:1,cat:'hp-consumer',brand:'HP',name:'HP Laptop 15s-fq5011TU – Core i3-1215U, 8GB, 512GB SSD, 15.6" FHD',price:'Rs. 47,999',img:'https://supremeindia.com/cdn/shop/files/1753350957666-01-_1_b45fb94c-1425-41d7-924a-8d74be6fe74c.png?v=1767170159&width=533',specs:'Processor: Intel Core i3-1215U\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 15.6" FHD\nOS: Windows 11 Home'},
+  {id:2,cat:'hp-consumer',brand:'HP',name:'HP Pavilion 15-eg3077TU – Core i5-1335U, 16GB, 512GB SSD, Win 11',price:'Rs. 72,999',img:'https://supremeindia.com/cdn/shop/files/1753351021273_01.png?v=1754118487&width=533',specs:'Processor: Intel Core i5-1335U\nRAM: 16GB DDR4\nStorage: 512GB SSD\nDisplay: 15.6" FHD\nOS: Windows 11 Home'},
+  {id:3,cat:'hp-consumer',brand:'HP',name:'HP ENVY x360 – Core i5-1230U, 8GB, 256GB, 15.6" Touch 2-in-1',price:'Rs. 89,999',img:'https://supremeindia.com/cdn/shop/files/1753350385425_01.png?v=1754118503&width=533',specs:'Processor: Intel Core i5-1230U\nRAM: 8GB DDR4\nStorage: 256GB SSD\nDisplay: 15.6" FHD Touch\nType: 2-in-1 Convertible'},
+  {id:4,cat:'hp-business',brand:'HP',name:'HP EliteBook 840 G11 BM4C7PT – Ultra 7 155U, 14" FHD, 16GB, 512GB, Win 11 Pro',price:'Rs. 1,05,699',img:'https://supremeindia.com/cdn/shop/files/1753350957666-01-_1_b45fb94c-1425-41d7-924a-8d74be6fe74c.png?v=1767170159&width=533',specs:'Processor: Intel Core Ultra 7-155U\nRAM: 16GB DDR5\nStorage: 512GB SSD\nDisplay: 14" FHD IPS\nOS: Windows 11 Pro'},
+  {id:5,cat:'hp-business',brand:'HP',name:'HP EliteBook 8 G1i U7-266V – 14" FHD Touch, 16GB, 1TB SSD, Win 11 Pro, 3Y',price:'Rs. 1,59,299',img:'https://supremeindia.com/cdn/shop/files/C27V6PT-_1.png?v=1761911167&width=533',specs:'Processor: Intel Core Ultra 7-266V\nRAM: 16GB DDR5\nStorage: 1TB SSD\nDisplay: 14" FHD Touch\nOS: Windows 11 Pro\nWarranty: 3 Years'},
+  {id:6,cat:'hp-business',brand:'HP',name:'HP ProBook 440 G11 – Core Ultra 5-125H, 16GB, 512GB, 14" FHD, Win 11 Pro',price:'Rs. 1,00,399',img:'https://supremeindia.com/cdn/shop/files/1753350198834_01.png?v=1754118485&width=370',specs:'Processor: Intel Core Ultra 5-125H\nRAM: 16GB DDR5\nStorage: 512GB SSD\nDisplay: 14" FHD\nOS: Windows 11 Pro'},
+  {id:7,cat:'hp-business',brand:'HP',name:'HP ZBook Firefly 14 G11 – Core Ultra 5-125U, 16GB, 512GB, 14" WUXGA Touch',price:'Rs. 97,999',img:'https://supremeindia.com/cdn/shop/files/1753350385425_01.png?v=1754118503&width=533',specs:'Processor: Intel Core Ultra 5-125U\nRAM: 16GB DDR5\nStorage: 512GB SSD\nDisplay: 14" WUXGA Touch\nOS: Windows 11 Pro'},
+  {id:8,cat:'hp-business',brand:'HP',name:'HP ZBook Firefly 16 G11 – Core Ultra 7-155H, 32GB, 1TB, RTX A500 4GB',price:'Rs. 1,70,999',img:'https://supremeindia.com/cdn/shop/files/1753350175145_01.png?v=1754118500&width=533',specs:'Processor: Intel Core Ultra 7-155H\nRAM: 32GB DDR5\nStorage: 1TB SSD\nGPU: NVIDIA RTX A500 4GB\nDisplay: 16" WUXGA'},
+  {id:9,cat:'hp-desktop',brand:'HP',name:'HP 280 G9 MicroTower – i5-13500, 16GB, 512GB SSD, Wi-Fi + Bluetooth',price:'Rs. 65,999',img:'https://supremeindia.com/cdn/shop/files/01_f9eebb4c-7490-4b05-8b1c-5dc2c8dfb283.png?v=1753776755&width=533',specs:'Processor: Intel Core i5-13500\nRAM: 16GB DDR4\nStorage: 512GB SSD\nConnectivity: Wi-Fi + Bluetooth\nForm Factor: MicroTower'},
+  {id:10,cat:'hp-desktop',brand:'HP',name:'HP ProDesk 400 G9 MT – i7-13700, 16GB, 512GB SSD, DOS',price:'Rs. 88,199',img:'https://supremeindia.com/cdn/shop/files/01_34394b53-fb8d-460e-af14-2bc26718a9db.png?v=1753776766&width=533',specs:'Processor: Intel Core i7-13700\nRAM: 16GB DDR4\nStorage: 512GB SSD\nOS: DOS'},
+  {id:11,cat:'hp-desktop',brand:'HP',name:'HP Z2 G9 Workstation – i7-14700, 16GB DDR5, 512GB+2TB, NVIDIA T1000 8GB',price:'Rs. 1,71,699',img:'https://supremeindia.com/cdn/shop/files/01_95822153-69ab-441e-9d10-5f13c68a1027.png?v=1753776781&width=533',specs:'Processor: Intel Core i7-14700\nRAM: 16GB DDR5\nStorage: 512GB SSD + 2TB HDD\nGPU: NVIDIA T1000 8GB\nOS: Windows 11 Pro'},
+  {id:12,cat:'hp-printer',brand:'HP',name:'HP Smart Tank 670 – Wireless All-in-One Ink Tank Printer, Duplex',price:'Rs. 21,899',img:'https://supremeindia.com/cdn/shop/files/01-b5b381a6-f72e-41a2-9306-ae9222c1bb4c-_1.png?v=1767171938&width=533',specs:'Type: Inkjet All-in-One\nFunctions: Print, Scan, Copy\nConnectivity: Wi-Fi, USB\nDuplex: Yes\nYield: 6,000 B&W / 8,000 Color pages'},
+  {id:13,cat:'hp-printer',brand:'HP',name:'HP DeskJet Ink Advantage 2338 – All-in-One Print/Scan/Copy, USB',price:'Rs. 6,199',img:'https://supremeindia.com/cdn/shop/files/01-691586fb-e0fb-4724-b881-89a581f20531-_1.png?v=1767171949&width=533',specs:'Type: Inkjet All-in-One\nFunctions: Print, Scan, Copy\nConnectivity: USB\nDuplex: Manual'},
+  {id:14,cat:'hp-printer',brand:'HP',name:'HP LaserJet Tank MFP 1005 – Monochrome Laser All-in-One, Free Installation',price:'Rs. 20,399',img:'https://supremeindia.com/cdn/shop/files/01-f6ccf17c-494f-4b22-8110-83fe50b4e45c-_1.png?v=1767171972&width=533',specs:'Type: Laser Monochrome\nFunctions: Print, Scan, Copy\nConnectivity: USB, Wi-Fi\nFree Installation: Yes'},
+  {id:15,cat:'hp-printer',brand:'HP',name:'HP Color LaserJet Pro MFP 4303fdw – 33PPM, Duplex, Wi-Fi, Fax, 3 Year',price:'Rs. 92,699',img:'https://supremeindia.com/cdn/shop/files/01-3fdc1985-528b-40ce-b547-c621d694fbbd-_1.png?v=1767171983&width=533',specs:'Type: Color Laser All-in-One\nSpeed: 33 PPM\nFunctions: Print, Scan, Copy, Fax\nConnectivity: Dual-Band Wi-Fi, Network\nDuplex: Automatic'},
+  {id:16,cat:'hp-printer',brand:'HP',name:'HP Laser MFP M438nda – A3 Monochrome Copier, Network, Duplex, ADF',price:'Rs. 61,699',img:'https://supremeindia.com/cdn/shop/files/01-f937fb57-3ec5-46e7-a7eb-90431c8af8af-_1.png?v=1767171961&width=533',specs:'Type: A3 Laser Monochrome\nFunctions: Print, Scan, Copy\nConnectivity: Network, USB\nDuplex: Yes\nADF: Yes'},
+  {id:17,cat:'cartridge',brand:'HP',name:'HP 678 Black Ink Advantage Cartridge',price:'Rs. 599',img:'https://supremeindia.com/cdn/shop/files/01-691586fb-e0fb-4724-b881-89a581f20531-_1.png?v=1767171949&width=533',specs:'Type: Black Ink Cartridge\nCompatibility: HP DeskJet Series\nYield: ~480 pages'},
+  {id:18,cat:'cartridge',brand:'HP',name:'HP 678 Tri-Color Ink Advantage Cartridge',price:'Rs. 649',img:'https://supremeindia.com/cdn/shop/files/01-b5b381a6-f72e-41a2-9306-ae9222c1bb4c-_1.png?v=1767171938&width=533',specs:'Type: Color Ink Cartridge\nCompatibility: HP DeskJet Series\nYield: ~450 pages'},
+  {id:19,cat:'asus-consumer',brand:'ASUS',name:'ASUS Vivobook 14 X1404VA-NK761WS – Core i3-1315U, 8GB, 512GB, 14" FHD, Win 11',price:'Rs. 43,399',img:'https://supremeindia.com/cdn/shop/files/01_1377733c-1b62-4770-914c-b0a1e38ae3c3.jpg?v=1753781104&width=533',specs:'Processor: Intel Core i3-1315U\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 14" FHD\nOS: Windows 11 Home'},
+  {id:20,cat:'asus-consumer',brand:'ASUS',name:'ASUS Vivobook S14 S3407VA-LY080WS – Core 5 210H, 16GB DDR5, 512GB, 14" WUXGA',price:'Rs. 64,999',img:'https://supremeindia.com/cdn/shop/files/01_422067d4-f140-4269-be7d-bf6f995fe21a.png?v=1754042986&width=533',specs:'Processor: Intel Core 5-210H\nRAM: 16GB DDR5\nStorage: 512GB SSD\nDisplay: 14" WUXGA Anti-Glare\nOS: Windows 11 Home + Office 2024'},
+  {id:21,cat:'asus-consumer',brand:'ASUS',name:'ASUS Creator K3605VC – Core i5-13420H, RTX 3050 4GB, 16GB, 16" WUXGA 144Hz',price:'Rs. 79,999',img:'https://supremeindia.com/cdn/shop/files/01_24a9b135-9641-4aa8-9d47-3be18299516f.png?v=1753781094&width=533',specs:'Processor: Intel Core i5-13420H\nRAM: 16GB DDR4\nStorage: 512GB SSD\nGPU: NVIDIA RTX 3050 4GB\nDisplay: 16" WUXGA 144Hz'},
+  {id:22,cat:'asus-consumer',brand:'ASUS',name:'ASUS Dual RTX 3050 OC 6GB (Dual-RTX3050-O6G)',price:'Rs. 24,999',img:'https://supremeindia.com/cdn/shop/files/ASAC0460-_1.png?v=1761911880&width=533',specs:'GPU: NVIDIA RTX 3050\nVRAM: 6GB GDDR6\nCooling: Dual Fan\nInterface: PCIe 4.0 x8'},
+  {id:23,cat:'asus-business',brand:'ASUS',name:'ASUS ExpertBook B1403CVA-S60532 – Core i3-1315U, 8GB, 512GB, 14" FHD, DOS',price:'Rs. 40,599',img:'https://supremeindia.com/cdn/shop/files/1753352616154_01.png?v=1753781051&width=533',specs:'Processor: Intel Core i3-1315U\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 14" FHD IPS\nOS: DOS\nColor: Gentle Grey'},
+  {id:24,cat:'asus-business',brand:'ASUS',name:'ASUS ExpertBook B1403CVA-S60579 – Core i3-1315U, 8GB, 512GB, Misty Grey, DOS',price:'Rs. 40,599',img:'https://supremeindia.com/cdn/shop/files/1753352634065_01.png?v=1753781052&width=533',specs:'Processor: Intel Core i3-1315U\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 14" FHD IPS\nOS: DOS\nColor: Misty Grey'},
+  {id:25,cat:'asus-business',brand:'ASUS',name:'ASUS B1400CEAE-EK2319R – Core i5, 8GB, 256GB, 14" FHD, Win 11 Pro',price:'Rs. 52,999',img:'https://supremeindia.com/cdn/shop/files/1753352169289_01.jpg?v=1753353786&width=533',specs:'Processor: Intel Core i5\nRAM: 8GB DDR4\nStorage: 256GB SSD\nDisplay: 14" FHD\nOS: Windows 11 Pro'},
+  {id:26,cat:'asus-business',brand:'ASUS',name:'ASUS B1502CBA-EJ0086 – Core i7, 16GB, 512GB, 15.6" FHD, Win 11 Pro',price:'Rs. 67,999',img:'https://supremeindia.com/cdn/shop/files/1753353623061_01.jpg?v=1753353789&width=533',specs:'Processor: Intel Core i7\nRAM: 16GB DDR4\nStorage: 512GB SSD\nDisplay: 15.6" FHD\nOS: Windows 11 Pro'},
+  {id:27,cat:'asus-desktop',brand:'ASUS',name:'ASUS ExpertCenter D500MA – Intel Pentium, 4GB, 256GB, DOS',price:'Rs. 28,999',img:'https://supremeindia.com/cdn/shop/files/01_f9eebb4c-7490-4b05-8b1c-5dc2c8dfb283.png?v=1753776755&width=533',specs:'Processor: Intel Pentium Gold\nRAM: 4GB DDR4\nStorage: 256GB SSD\nOS: DOS'},
+  {id:28,cat:'lenovo',brand:'Lenovo',name:'Lenovo IdeaPad Slim 3 – Core i3-1215U, 8GB, 512GB, 15.6" FHD, Win 11',price:'Rs. 39,999',img:'https://supremeindia.com/cdn/shop/files/1753353869980_01.png?v=1753354023&width=533',specs:'Processor: Intel Core i3-1215U\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 15.6" FHD\nOS: Windows 11 Home S'},
+  {id:29,cat:'lenovo',brand:'Lenovo',name:'Lenovo ThinkPad E14 Gen 5 – Ryzen 5 7530U, 16GB, 512GB, 14" FHD, Win 11 Pro',price:'Rs. 68,999',img:'https://supremeindia.com/cdn/shop/files/1753352185941_01.jpg?v=1753353783&width=533',specs:'Processor: AMD Ryzen 5 7530U\nRAM: 16GB DDR4\nStorage: 512GB SSD\nDisplay: 14" FHD IPS\nOS: Windows 11 Pro'},
+  {id:30,cat:'lenovo',brand:'Lenovo',name:'Lenovo V14 G4 – Core i5-1335U, 8GB, 512GB, 14" FHD, Win 11',price:'Rs. 48,999',img:'https://supremeindia.com/cdn/shop/files/1753352188083_01.jpg?v=1753353799&width=533',specs:'Processor: Intel Core i5-1335U\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 14" FHD\nOS: Windows 11 Home'},
+  {id:31,cat:'lenovo-desktop',brand:'Lenovo',name:'Lenovo IdeaCentre 3 Desktop – Core i5-12400, 8GB, 512GB, DOS',price:'Rs. 42,999',img:'https://supremeindia.com/cdn/shop/files/01_95822153-69ab-441e-9d10-5f13c68a1027.png?v=1753776781&width=533',specs:'Processor: Intel Core i5-12400\nRAM: 8GB DDR4\nStorage: 512GB SSD\nOS: DOS'},
+  {id:32,cat:'monitor',brand:'HP',name:'HP M24fw – 23.8" IPS FHD Monitor, 75Hz, AMD FreeSync',price:'Rs. 14,999',img:'https://supremeindia.com/cdn/shop/collections/Monitors.png?v=1752059395',specs:'Display: 23.8" IPS\nResolution: 1920x1080 FHD\nRefresh Rate: 75Hz\nAMD FreeSync: Yes'},
+  {id:33,cat:'monitor',brand:'BenQ',name:'BenQ GW2480 – 23.8" IPS, Eye-Care, FHD, Low Blue Light',price:'Rs. 12,999',img:'https://supremeindia.com/cdn/shop/collections/Monitors.png?v=1752059395',specs:'Display: 23.8" IPS\nResolution: 1920x1080 FHD\nEye-Care: Yes\nRefresh Rate: 60Hz'},
+  {id:34,cat:'monitor',brand:'Samsung',name:'Samsung 27" Flat Monitor – FHD, 75Hz, HDMI, AMD FreeSync',price:'Rs. 16,499',img:'https://supremeindia.com/cdn/shop/collections/Monitors.png?v=1752059395',specs:'Display: 27" VA Panel\nResolution: 1920x1080 FHD\nRefresh Rate: 75Hz'},
+  {id:35,cat:'monitor',brand:'LG',name:'LG 24MK430H-B – 23.8" IPS FHD, AMD FreeSync, 75Hz',price:'Rs. 13,499',img:'https://supremeindia.com/cdn/shop/collections/Monitors.png?v=1752059395',specs:'Display: 23.8" IPS\nResolution: 1920x1080 FHD\nRefresh Rate: 75Hz'},
+  {id:36,cat:'synology',brand:'Synology',name:'Synology Barebone NAS RS1619xs+ (N)',price:'Rs. 2,92,599',img:'https://supremeindia.com/cdn/shop/files/1754545972856_RS1619xs_2B.png?v=1754546336&width=533',specs:'Bays: 4 + 2 eSATA\nCPU: Intel Xeon D-1527\nNetwork: 2x GbE + 2x 10GbE'},
+  {id:37,cat:'synology',brand:'Synology',name:'Synology RS1221RP+ NAS (N)',price:'Rs. 2,12,899',img:'https://supremeindia.com/cdn/shop/files/1754546190491-RS1221RP-2B-_1.png?v=1767170661&width=533',specs:'Bays: 8\nCPU: AMD Ryzen V1500B\nNetwork: 4x GbE\nRedundant Power: Yes'},
+  {id:38,cat:'synology',brand:'Synology',name:'Synology RS822RP+ NAS (N)',price:'Rs. 1,64,399',img:'https://supremeindia.com/cdn/shop/files/1754546080625_RS822RP_2B.png?v=1754546347&width=533',specs:'Bays: 4\nCPU: AMD Ryzen V1500B\nNetwork: 4x GbE\nRedundant Power: Yes'},
+  {id:39,cat:'synology',brand:'Synology',name:'Synology RS1221+ NAS (N)',price:'Rs. 1,57,999',img:'https://supremeindia.com/cdn/shop/files/1754545918123-RS1221-2B-_1.png?v=1767170650&width=533',specs:'Bays: 8\nCPU: AMD Ryzen V1500B\nNetwork: 4x GbE'},
+  {id:40,cat:'synology',brand:'Synology',name:'Synology Barebone NAS DS1825+ (N)',price:'Rs. 1,33,799',img:'https://supremeindia.com/cdn/shop/files/1754546132088-01-_1.png?v=1761911624&width=533',specs:'Bays: 8\nCPU: AMD Ryzen V1500B\nNetwork: 2x GbE'},
+  {id:41,cat:'walkie',brand:'Himalayan',name:'Himalayan Blaze X1 – PMR Lic-Free 446 MHz, Long-Range, Durable Design',price:'Rs. 9,099',img:'https://supremeindia.com/cdn/shop/files/HimalayanWalkyTalkyBlazeX1-Image02.jpg?v=1754391366&width=533',specs:'Frequency: 446 MHz (PMR Lic-Free)\nRange: Up to 5 KM\nChannels: 8\nBattery: Li-ion Rechargeable'},
+  {id:42,cat:'walkie',brand:'Himalayan',name:'Himalayan Blaze Z4 – PMR Lic-Free 446 MHz, Rugged Design',price:'Rs. 10,499',img:'https://supremeindia.com/cdn/shop/files/HimalayanBlazeZ4Walki-Talkie_Image02.jpg?v=1754391313&width=533',specs:'Frequency: 446 MHz (PMR Lic-Free)\nRange: Up to 6 KM\nChannels: 8\nRugged: IP54'},
+  {id:43,cat:'walkie',brand:'Himalayan',name:'Himalayan Blaze M1 – PMR Lic-Free 446 MHz, Rugged Design',price:'Rs. 7,699',img:'https://supremeindia.com/cdn/shop/files/HimalayanBlazeM1Walki-Talkie_Image02.jpg?v=1754391248&width=533',specs:'Frequency: 446 MHz (PMR Lic-Free)\nRange: Up to 4 KM\nChannels: 8'},
+  {id:44,cat:'pos',brand:'Posiflex',name:'Posiflex RT-5015 – Fanless 15" Touch POS Terminal, Core i5',price:'Rs. 85,000',img:'https://supremeindia.com/cdn/shop/collections/POS_Solutions.png?v=1752060753',specs:'Display: 15" Touch Screen\nCPU: Intel Core i5\nStorage: SSD\nFanless: Yes'},
+  {id:45,cat:'pos',brand:'Zebra',name:'Zebra ZD421 – 4" Desktop Label Printer, Thermal Direct',price:'Rs. 14,999',img:'https://supremeindia.com/cdn/shop/collections/POS_Solutions.png?v=1752060753',specs:'Type: Thermal Direct\nPrint Width: 4"\nConnectivity: USB, Bluetooth'},
+  {id:46,cat:'pos',brand:'Rugtek',name:'Rugtek RP3200 – 80mm Thermal Receipt Printer, USB+BT+LAN',price:'Rs. 6,500',img:'https://supremeindia.com/cdn/shop/collections/POS_Solutions.png?v=1752060753',specs:'Type: Thermal Receipt Printer\nPaper Width: 80mm\nSpeed: 250mm/s\nConnectivity: USB, Bluetooth, LAN'},
+  {id:47,cat:'lfd',brand:'Samsung',name:'Samsung 65" QB65CE – 4K Crystal UHD Business Signage, 16/7',price:'Rs. 81,799',img:'https://supremeindia.com/cdn/shop/files/01_d4ea7357-19e8-4e93-8e44-1d2e30e147ce.png?v=1753538567&width=533',specs:'Size: 65"\nResolution: 4K UHD\nBrightness: 350 nits\nOperation: 16/7\nWarranty: 3 Years Onsite'},
+  {id:48,cat:'lfd',brand:'LG',name:'LG 55" 4K Commercial Display – 55UH5J-H, 24/7, 500 Nits',price:'Rs. 1,10,000',img:'https://supremeindia.com/cdn/shop/collections/Large_Format_Displays.png?v=1753340917',specs:'Size: 55"\nResolution: 4K UHD\nBrightness: 500 nits\nOperation: 24/7'},
+  {id:49,cat:'lfd',brand:'Sony',name:'Sony BRAVIA 4K LFD FW-65BZ40L – 65" Professional Display, 24/7',price:'Rs. 1,45,000',img:'https://supremeindia.com/cdn/shop/collections/Large_Format_Displays.png?v=1753340917',specs:'Size: 65"\nResolution: 4K UHD\nBrightness: 550 nits\nOperation: 24/7\nAndroid: Yes'},
+  {id:50,cat:'projector',brand:'BenQ',name:'BenQ MW560 – WXGA Business Projector, 4000 Lumens, HDMI',price:'Rs. 42,000',img:'https://supremeindia.com/cdn/shop/collections/Projector1_1.png?v=1752063311',specs:'Resolution: WXGA (1280x800)\nBrightness: 4000 Lumens\nConnectivity: HDMI, VGA, USB'},
+  {id:51,cat:'projector',brand:'Sony',name:'Sony VPL-EW455 – WXGA Projector, 3600 Lumens, 3LCD',price:'Rs. 68,000',img:'https://supremeindia.com/cdn/shop/collections/Projector1_1.png?v=1752063311',specs:'Technology: 3LCD\nResolution: WXGA\nBrightness: 3600 Lumens\nLamp Life: 6000 hrs'},
+  {id:52,cat:'networking',brand:'Cisco',name:'Cisco SG110-24HP – 24-Port PoE Gigabit Unmanaged Switch',price:'Rs. 18,500',img:'https://supremeindia.com/cdn/shop/files/Cisco.svg?v=1752589023',specs:'Ports: 24x GbE PoE + 2x SFP\nPoE Budget: 100W\nManaged: Unmanaged'},
+  {id:53,cat:'networking',brand:'Aruba',name:'Aruba Instant On AP22 – Wi-Fi 6 Indoor Access Point',price:'Rs. 9,999',img:'https://supremeindia.com/cdn/shop/collections/Monitors.png?v=1752059395',specs:'Standard: Wi-Fi 6 (802.11ax)\nBands: Dual Band\nMax Speed: 1774 Mbps'},
+  {id:54,cat:'networking',brand:'D-Link',name:'D-Link DGS-1016D – 16-Port Gigabit Unmanaged Switch',price:'Rs. 4,999',img:'https://supremeindia.com/cdn/shop/files/D-Link-Logo.wine.svg?v=1751276449',specs:'Ports: 16x GbE\nBackplane: 32 Gbps\nManaged: Unmanaged'},
+  {id:55,cat:'server',brand:'HPE',name:'HPE ProLiant ML30 Gen10 Plus – Tower Server, Xeon E-2314, 16GB, 1TB',price:'Rs. 1,85,000',img:'https://supremeindia.com/cdn/shop/files/Hewlett_Packard_Enterprise_b08aaa8b-e228-477a-88ce-3c4fa7b28283.svg?v=1752580059',specs:'CPU: Intel Xeon E-2314\nRAM: 16GB DDR4 ECC\nStorage: 1TB HDD\nForm Factor: Tower'},
+  {id:56,cat:'server',brand:'HPE',name:'HPE ProLiant DL380 Gen10 Plus – 2U Rack Server, Xeon Silver 4314',price:'Rs. 4,20,000',img:'https://supremeindia.com/cdn/shop/files/Hewlett_Packard_Enterprise_b08aaa8b-e228-477a-88ce-3c4fa7b28283.svg?v=1752580059',specs:'CPU: Intel Xeon Silver 4314\nRAM: 32GB DDR4 ECC\nStorage: 2x 480GB SSD\nForm Factor: 2U Rack'},
+  {id:57,cat:'security',brand:'Bosch',name:'Bosch FLEXIDOME 5100i – 2MP Fixed Dome Camera, IR, IP66',price:'Rs. 12,500',img:'https://supremeindia.com/cdn/shop/files/Bosch.svg?v=1752588395',specs:'Resolution: 2MP (1080p)\nType: Fixed Dome\nIR Range: 30m\nIP Rating: IP66'},
+  {id:58,cat:'security',brand:'Bosch',name:'Bosch DIVAR IP 3000 – 4-Channel NVR, 1TB HDD, H.265',price:'Rs. 22,000',img:'https://supremeindia.com/cdn/shop/files/Bosch.svg?v=1752588395',specs:'Channels: 4\nStorage: 1TB HDD\nCompression: H.265\nResolution: Up to 8MP'},
+  {id:59,cat:'storage',brand:'Seagate',name:'Seagate 2TB External HDD – BarraCuda Portable, USB 3.0',price:'Rs. 4,999',img:'https://supremeindia.com/cdn/shop/files/Seagate_Technology.svg?v=1752585638',specs:'Capacity: 2TB\nInterface: USB 3.0\nForm Factor: 2.5" Portable'},
+  {id:60,cat:'storage',brand:'WD',name:'WD 4TB My Passport – Portable External HDD, USB-C',price:'Rs. 8,999',img:'https://supremeindia.com/cdn/shop/files/Western-Digital-Logo-2025.svg?v=1754388168',specs:'Capacity: 4TB\nInterface: USB-C 3.2\nForm Factor: Portable'},
+  {id:61,cat:'ups',brand:'APC',name:'APC 600VA UPS – BVX600LI, 230V, Line Interactive',price:'Rs. 3,799',img:'https://supremeindia.com/cdn/shop/files/APC.svg?v=1752587311',specs:'Capacity: 600VA / 330W\nTopology: Line Interactive\nVoltage: 230V'},
+  {id:62,cat:'ups',brand:'APC',name:'APC 1KVA UPS – BX1000MI, 230V, Line Interactive',price:'Rs. 7,499',img:'https://supremeindia.com/cdn/shop/files/APC.svg?v=1752587311',specs:'Capacity: 1000VA / 600W\nTopology: Line Interactive\nVoltage: 230V'},
+  {id:63,cat:'gadget',brand:'JBL',name:'JBL Flip 6 – Portable Waterproof Bluetooth Speaker, IP67',price:'Rs. 9,999',img:'https://supremeindia.com/cdn/shop/files/JBL_0a8bd185-f77f-4dfa-af7e-06c86086dc3a.svg?v=1752589267',specs:'Type: Portable Bluetooth Speaker\nWaterproof: IP67\nBattery: 12 Hours'},
+  {id:64,cat:'gadget',brand:'Samsung',name:'Samsung Galaxy S24 – 5G, 8GB RAM, 128GB, Snapdragon 8 Gen 3',price:'Rs. 74,999',img:'https://supremeindia.com/cdn/shop/files/Samsung_48f62631-b484-4990-8168-aadbfef66c17.svg?v=1752588594',specs:'CPU: Snapdragon 8 Gen 3\nRAM: 8GB\nStorage: 128GB\nDisplay: 6.2" Dynamic AMOLED 120Hz'},
+  {id:65,cat:'accessory',brand:'Logitech',name:'Logitech MX Keys S – Advanced Wireless Keyboard',price:'Rs. 8,495',img:'https://supremeindia.com/cdn/shop/files/Logitech-Logo.svg?v=1752585612',specs:'Type: Wireless Keyboard\nConnectivity: Bluetooth, Logi Bolt\nBacklit: Yes'},
+  {id:66,cat:'accessory',brand:'Logitech',name:'Logitech MX Master 3S – Performance Wireless Mouse',price:'Rs. 8,995',img:'https://supremeindia.com/cdn/shop/files/Logitech-Logo.svg?v=1752585612',specs:'Type: Wireless Mouse\nDPI: 200-8000\nConnectivity: Bluetooth, Logi Bolt\nBattery: 70 days'},
+  {id:67,cat:'voip',brand:'Poly',name:'Poly Studio X30 – 4K Video Bar, USB-C, AI Noise Cancellation',price:'Rs. 85,000',img:'https://supremeindia.com/cdn/shop/files/poly.png?v=1752564625',specs:'Camera: 4K 120° FOV\nAI Noise Cancellation: Yes\nConnectivity: USB-C'},
+  {id:68,cat:'clearance',brand:'HP',name:'[CLEARANCE] HP Laptop 14s-dq2535TU – Core i3-1115G4, 8GB, 256GB',price:'Rs. 28,999',img:'https://supremeindia.com/cdn/shop/files/1753350957666-01-_1_b45fb94c-1425-41d7-924a-8d74be6fe74c.png?v=1767170159&width=533',specs:'Processor: Intel Core i3-1115G4\nRAM: 8GB DDR4\nStorage: 256GB SSD\nDisplay: 14" HD'},
+  {id:69,cat:'clearance',brand:'ASUS',name:'[CLEARANCE] ASUS VivoBook 15 X515EA – Core i5-1135G7, 8GB, 512GB',price:'Rs. 34,999',img:'https://supremeindia.com/cdn/shop/files/1753352616154_01.png?v=1753781051&width=533',specs:'Processor: Intel Core i5-1135G7\nRAM: 8GB DDR4\nStorage: 512GB SSD\nDisplay: 15.6" FHD'},
+  {id:70,cat:'clearance',brand:'Sony',name:'[CLEARANCE] Sony FW-43BZ35J – 43" 4K Signage Display',price:'Rs. 52,000',img:'https://supremeindia.com/cdn/shop/files/Sony-Logo.wine.svg?v=1751276449',specs:'Size: 43"\nResolution: 4K UHD\nBrightness: 400 nits\nOS: Android'},
+  {id:71,cat:'refurbished',brand:'HP',name:'[Refurbished] HP EliteBook 840 G5 – Core i5-8350U, 8GB, 256GB, 14" FHD',price:'Rs. 18,999',img:'https://supremeindia.com/cdn/shop/files/True_Value_Laptops.svg?v=1752588778',specs:'Condition: Grade A Refurbished\nProcessor: Intel Core i5-8350U\nRAM: 8GB DDR4\nStorage: 256GB SSD\nWarranty: 90 Days'},
+  {id:72,cat:'refurbished',brand:'HP',name:'[Refurbished] HP ProDesk 400 G4 SFF – Core i5-7500, 8GB, 500GB HDD',price:'Rs. 12,500',img:'https://supremeindia.com/cdn/shop/files/True_Value_Laptops.svg?v=1752588778',specs:'Condition: Grade A Refurbished\nProcessor: Intel Core i5-7500\nRAM: 8GB DDR4\nStorage: 500GB HDD\nWarranty: 90 Days'},
+];
+
+// ── SLIDER ──
+let curS=0;
+const slides=document.querySelectorAll('.slide');
+const dotsEl=document.getElementById('slideDots');
+slides.forEach((_,i)=>{const d=document.createElement('span');if(!i)d.classList.add('active');d.onclick=()=>goS(i);dotsEl.appendChild(d)});
+const getDots=()=>dotsEl.querySelectorAll('span');
+function goS(n){slides[curS].classList.remove('active');getDots()[curS].classList.remove('active');curS=(n+slides.length)%slides.length;slides[curS].classList.add('active');getDots()[curS].classList.add('active')}
+function changeSlide(d){goS(curS+d);resetT()}
+let timer=setInterval(()=>goS(curS+1),4500);
+function resetT(){clearInterval(timer);timer=setInterval(()=>goS(curS+1),4500)}
+
+// ── NAV ──
+function toggleNav(btn){
+  const item=btn.closest('.nav-item');
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.nav-item.open').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen)item.classList.add('open');
+}
+document.addEventListener('click',e=>{if(!e.target.closest('.nav-item'))document.querySelectorAll('.nav-item.open').forEach(i=>i.classList.remove('open'))});
+
+// ── CART ──
+let cart=[];
+function openCart(){document.getElementById('cartOverlay').classList.add('open');document.body.style.overflow='hidden';renderCart()}
+function closeCart(){document.getElementById('cartOverlay').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('cartOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closeCart()});
+function addToCart(id){
+  const p=P.find(x=>x.id===id);if(!p)return;
+  const ex=cart.find(c=>c.id===id);
+  if(ex)ex.qty++;else cart.push({...p,qty:1});
+  updateBadge();showToast('✅ Added: '+p.name.slice(0,45)+'…');
+}
+function removeFromCart(id){cart=cart.filter(c=>c.id!==id);updateBadge();renderCart()}
+function changeQty(id,d){const i=cart.find(c=>c.id===id);if(!i)return;i.qty+=d;if(i.qty<=0)removeFromCart(id);else{updateBadge();renderCart()}}
+function updateBadge(){const t=cart.reduce((s,c)=>s+c.qty,0);document.getElementById('cartBadge').textContent=t}
+function pp(s){return parseInt(s.replace(/[^0-9]/g,''))||0}
+function fp(n){return 'Rs. '+n.toLocaleString('en-IN')+'.00'}
+function renderCart(){
+  const el=document.getElementById('cartItems'),foot=document.getElementById('cartFoot');
+  if(!cart.length){
+    el.innerHTML='<div class="c-empty"><div class="c-empty-icon">🛒</div><p>Your cart is empty</p><button onclick="closeCart()">Continue Shopping</button></div>';
+    foot.style.display='none';return;
+  }
+  el.innerHTML=cart.map(c=>`<div class="c-item">
+    <img class="c-item-img" src="${c.img}" alt="">
+    <div class="c-item-info">
+      <div class="c-item-brand">${c.brand}</div>
+      <div class="c-item-name">${c.name.slice(0,65)}…</div>
+      <div class="c-item-price">${c.price}</div>
+      <div class="c-item-qty">
+        <button class="qty-btn" onclick="changeQty(${c.id},-1)">−</button>
+        <span class="qty-val">${c.qty}</span>
+        <button class="qty-btn" onclick="changeQty(${c.id},1)">+</button>
+      </div>
+    </div>
+    <button class="c-item-del" onclick="removeFromCart(${c.id})" title="Remove">🗑</button>
+  </div>`).join('');
+  const total=cart.reduce((s,c)=>s+pp(c.price)*c.qty,0);
+  document.getElementById('cartTotal').textContent=fp(total);
+  foot.style.display='block';
+}
+
+// ── PRODUCT MODAL ──
+function openPDM(id){
+  const p=P.find(x=>x.id===id);if(!p)return;
+  document.getElementById('pdm-img').src=p.img;
+  document.getElementById('pdm-brand').textContent=p.brand;
+  document.getElementById('pdm-name').textContent=p.name;
+  document.getElementById('pdm-price').textContent=p.price;
+  document.getElementById('pdm-specs').innerHTML=p.specs.split('\n').map(s=>'• '+s).join('<br>');
+  document.getElementById('pdm-atc-btn').onclick=()=>{addToCart(id);closePDM()};
+  document.getElementById('pdmOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closePDM(){document.getElementById('pdmOverlay').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('pdmOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closePDM()});
+
+// ── ALL PRODUCTS PAGE ──
+let apF='all';
+function openAllProducts(){
+  apF='all';
+  document.getElementById('ap-title').textContent='All Products';
+  document.getElementById('ap-search').value='';
+  document.querySelectorAll('.filter-btn').forEach((b,i)=>b.classList.toggle('active',i===0));
+  renderAP();
+  document.getElementById('all-products-page').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function FP(title,f){
+  apF=f;
+  document.getElementById('ap-title').textContent=title;
+  document.getElementById('ap-search').value='';
+  document.querySelectorAll('.filter-btn').forEach(b=>{
+    const fn=b.getAttribute('onclick')||'';
+    b.classList.toggle('active',fn.includes("'"+f+"'"));
+  });
+  renderAP();
+  document.getElementById('all-products-page').classList.add('open');
+  document.body.style.overflow='hidden';
+  return false;
+}
+function closeAllProducts(){document.getElementById('all-products-page').classList.remove('open');document.body.style.overflow=''}
+function setFilter(f,btn){apF=f;document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderAP()}
+
+const CAT_NAMES={
+  'hp-consumer':'HP Consumer Laptops','hp-business':'HP Business Laptops','hp-desktop':'HP Desktops','hp-printer':'HP Printers',
+  'cartridge':'Cartridges & Toners','asus-consumer':'ASUS Consumer Laptops','asus-business':'ASUS Business Laptops',
+  'asus-desktop':'ASUS Desktops','lenovo':'Lenovo Laptops','lenovo-desktop':'Lenovo Desktops','monitor':'Monitors',
+  'synology':'Synology NAS','walkie':'Walkie Talkies','pos':'POS Solutions','lfd':'Large Format Displays',
+  'projector':'Projectors','networking':'Networking','server':'Servers (HPE)','security':'Security (Bosch)',
+  'storage':'Storage','ups':'UPS Systems','gadget':'Gadgets','accessory':'PC Accessories','voip':'Video & Voice (Poly)',
+  'clearance':'Clearance Sale','refurbished':'Refurbished Products'
+};
+
+function renderAP(){
+  const q=document.getElementById('ap-search').value.toLowerCase();
+  let prods=apF==='all'?[...P]:P.filter(p=>p.cat===apF);
+  if(q)prods=prods.filter(p=>p.name.toLowerCase().includes(q)||p.brand.toLowerCase().includes(q));
+  const body=document.getElementById('ap-body');
+  if(!prods.length){body.innerHTML='<div style="text-align:center;padding:60px;color:var(--muted)"><div style="font-size:48px">🔍</div><p style="font-size:16px;margin-top:12px">No products found. Try a different search.</p></div>';return}
+  if(apF==='all'&&!q){
+    const cats=[...new Set(P.map(p=>p.cat))];
+    body.innerHTML=cats.map(c=>{
+      const items=P.filter(p=>p.cat===c);
+      return`<div class="ap-section"><div class="ap-section-title">🏷 ${CAT_NAMES[c]||c} <span style="font-size:14px;font-weight:400;color:var(--muted)">(${items.length} products)</span></div><div class="prod-grid">${items.map(pc).join('')}</div></div>`;
+    }).join('');
+  }else{
+    body.innerHTML='<div class="prod-grid">'+prods.map(pc).join('')+'</div>';
+  }
+}
+
+function pc(p){
+  const badge=p.cat==='clearance'?'<div class="prod-badge">SALE</div>':p.cat==='refurbished'?'<div class="prod-badge">REFURB</div>':'';
+  return`<div class="prod-card">
+    ${badge}
+    <div class="prod-img" onclick="openPDM(${p.id})"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>
+    <div class="prod-info">
+      <div class="prod-brand">${p.brand}</div>
+      <div class="prod-name" onclick="openPDM(${p.id})">${p.name}</div>
+      <div class="prod-price">${p.price}</div>
+    </div>
+    <button class="atc-btn" onclick="addToCart(${p.id})">🛒 Add to Cart</button>
+  </div>`;
+}
+
+// ── HOME GRIDS ──
+function rg(ids,elId){document.getElementById(elId).innerHTML=ids.map(id=>pc(P.find(p=>p.id===id))).join('')}
+rg([4,5,7,9,10,11,6,8],'hp-grid');
+rg([12,13,14,15],'printer-grid');
+rg([23,19,20,21,25,26,22,24],'asus-grid');
+rg([41,42,43],'walkie-grid');
+rg([36,37,38,39,40],'synology-grid');
+
+// ── SEARCH ──
+function doSearch(){
+  const q=document.getElementById('searchInput').value.trim();
+  if(!q)return;
+  apF='all';
+  document.getElementById('ap-title').textContent='Search: "'+q+'"';
+  document.getElementById('ap-search').value=q;
+  document.querySelectorAll('.filter-btn').forEach((b,i)=>b.classList.toggle('active',i===0));
+  renderAP();
+  document.getElementById('all-products-page').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+document.getElementById('searchInput').addEventListener('keypress',e=>{if(e.key==='Enter')doSearch()});
+
+// ── TOAST ──
+let tt;
+function showToast(msg){
+  const t=document.getElementById('toast');
+  document.getElementById('toastMsg').textContent=msg;
+  t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),3000);
+}
+</script>
+</body>
+</html>
